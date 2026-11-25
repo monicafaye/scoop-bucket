@@ -1,13 +1,16 @@
 {
-    "version": "0.3.0",
+    "version": "0.4.0",
     "description": "Terminal editor for Typst with live math concealment, document outline, tinymist LSP, and Sixel preview",
     "homepage": "https://github.com/monicafaye/TypX",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/monicafaye/TypX/releases/download/v0.3.0/typx-0.3.0-windows-amd64.zip",
-            "hash": "e196325f18684b9274a5144cd66f3d4f7f0a6781e098968ddcf09b02af1e2d78",
-            "extract_dir": "typx-0.3.0-windows-amd64"
+            "url": "https://github.com/monicafaye/TypX/releases/download/v0.4.0/typx-0.4.0-windows-amd64.zip",
+            "hash": "9b4fd43d4658ce7769ece8c6c201b7c11a7abe30c785a72208d4dfe2bb6a7b7e"
+        },
+        "arm64": {
+            "url": "https://github.com/monicafaye/TypX/releases/download/v0.4.0/typx-0.4.0-windows-arm64.zip",
+            "hash": "7461318da522c07726dfb4bd85f15af06d9646ee2626d7d433a4e7edd23c6e15"
         }
     },
     "bin": "typx.exe",
